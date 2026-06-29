@@ -1,0 +1,69 @@
+{
+    "zones": [
+        {
+            "id": 1,
+            "name": "barley_tea",
+            "product_id": "4710421076794",
+            "quantity": 24,
+            "zone_roi": [
+                19,
+                595,
+                896,
+                170
+            ],
+            "zone_area": 152320
+        },
+        {
+            "id": 2,
+            "name": "mr_brown_coffee",
+            "product_id": "4710085247790",
+            "quantity": 24,
+            "zone_roi": [
+                27,
+                816,
+                876,
+                137
+            ],
+            "zone_area": 120012
+        },
+        {
+            "id": 3,
+            "name": "pocali_sweat",
+            "product_id": "4716426850414",
+            "quantity": 24,
+            "zone_roi": [
+                75,
+                1017,
+                765,
+                92
+            ],
+            "zone_area": 70380
+        },
+        {
+            "id": 4,
+            "name": "bessie_peach_tea",
+            "product_id": "4716908660371",
+            "quantity": 24,
+            "zone_roi": [
+                235,
+                1202,
+                533,
+                82
+            ],
+            "zone_area": 43706
+        },
+        {
+            "id": 5,
+            "name": "konjac_noodle",
+            "product_id": "4712558340496",
+            "quantity": 2,
+            "zone_roi": [
+                70,
+                1161,
+                163,
+                125
+            ],
+            "zone_area": 20375
+        }
+    ]
+}

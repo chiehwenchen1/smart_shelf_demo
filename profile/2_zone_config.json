@@ -1,0 +1,160 @@
+{
+    "zones": [
+        {
+            "id": 1,
+            "name": "big_cola",
+            "product_id": "4710018148408",
+            "quantity": 12,
+            "zone_roi": [
+                63,
+                24,
+                386,
+                163
+            ],
+            "zone_area": 62918
+        },
+        {
+            "id": 2,
+            "name": "small_cola",
+            "product_id": "4710018176104",
+            "quantity": 11,
+            "zone_roi": [
+                449,
+                43,
+                430,
+                171
+            ],
+            "zone_area": 73530
+        },
+        {
+            "id": 3,
+            "name": "sprite_can",
+            "product_id": "4710018000409",
+            "quantity": 32,
+            "zone_roi": [
+                39,
+                286,
+                866,
+                115
+            ],
+            "zone_area": 99590
+        },
+        {
+            "id": 4,
+            "name": "cola_can",
+            "product_id": "4710018000102",
+            "quantity": 32,
+            "zone_roi": [
+                24,
+                485,
+                879,
+                122
+            ],
+            "zone_area": 107238
+        },
+        {
+            "id": 5,
+            "name": "lipton_original",
+            "product_id": "4710094021954",
+            "quantity": 14,
+            "zone_roi": [
+                17,
+                677,
+                367,
+                115
+            ],
+            "zone_area": 42205
+        },
+        {
+            "id": 6,
+            "name": "lipton_chocolate",
+            "product_id": "4710094018770",
+            "quantity": 33,
+            "zone_roi": [
+                387,
+                677,
+                520,
+                122
+            ],
+            "zone_area": 63440
+        },
+        {
+            "id": 7,
+            "name": "bubble_jasmine_tea",
+            "product_id": "4710958924841",
+            "quantity": 28,
+            "zone_roi": [
+                19,
+                871,
+                668,
+                111
+            ],
+            "zone_area": 74148
+        },
+        {
+            "id": 8,
+            "name": "bubble_black_tea",
+            "product_id": "4710958924612",
+            "quantity": 8,
+            "zone_roi": [
+                687,
+                871,
+                194,
+                111
+            ],
+            "zone_area": 21534
+        },
+        {
+            "id": 9,
+            "name": "bubble_green_tea",
+            "product_id": "4710958924582",
+            "quantity": 31,
+            "zone_roi": [
+                31,
+                1044,
+                636,
+                89
+            ],
+            "zone_area": 56604
+        },
+        {
+            "id": 10,
+            "name": "bubble_black_tea",
+            "product_id": "4710958924612",
+            "quantity": 9,
+            "zone_roi": [
+                672,
+                1034,
+                180,
+                94
+            ],
+            "zone_area": 16920
+        },
+        {
+            "id": 11,
+            "name": "jasmine_honey_tea",
+            "product_id": "4710105037738",
+            "quantity": 26,
+            "zone_roi": [
+                221,
+                1229,
+                588,
+                79
+            ],
+            "zone_area": 46452
+        },
+        {
+            "id": 12,
+            "name": "konjac_noodle",
+            "product_id": "4712558340496",
+            "quantity": 2,
+            "zone_roi": [
+                51,
+                1186,
+                170,
+                122
+            ],
+            "zone_area": 20740
+        }
+    ]
+}

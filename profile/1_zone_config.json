@@ -1,0 +1,381 @@
+{
+    "zones": [
+        {
+            "id": 1,
+            "name": "pepsi",
+            "product_id": "4710110803526",
+            "quantity": 24,
+            "zone_roi": [
+                84,
+                31,
+                567,
+                159
+            ],
+            "zone_area": 90153
+        },
+        {
+            "id": 2,
+            "name": "sprite",
+            "product_id": "4710018028601",
+            "quantity": 2,
+            "zone_roi": [
+                651,
+                39,
+                108,
+                148
+            ],
+            "zone_area": 15984
+        },
+        {
+            "id": 3,
+            "name": "cola",
+            "product_id": "4710018028809",
+            "quantity": 2,
+            "zone_roi": [
+                759,
+                43,
+                115,
+                154
+            ],
+            "zone_area": 17710
+        },
+        {
+            "id": 4,
+            "name": "budweiser",
+            "product_id": "01801828",
+            "quantity": 24,
+            "zone_roi": [
+                53,
+                250,
+                564,
+                127
+            ],
+            "zone_area": 71628
+        },
+        {
+            "id": 5,
+            "name": "asahi",
+            "product_id": "4901004006813",
+            "quantity": 16,
+            "zone_roi": [
+                617,
+                245,
+                262,
+                146
+            ],
+            "zone_area": 38252
+        },
+        {
+            "id": 6,
+            "name": "heineken",
+            "product_id": "8712000061821",
+            "quantity": 24,
+            "zone_roi": [
+                27,
+                444,
+                400,
+                156
+            ],
+            "zone_area": 62400
+        },
+        {
+            "id": 7,
+            "name": "green_label",
+            "product_id": "4901411002019",
+            "quantity": 24,
+            "zone_roi": [
+                430,
+                444,
+                487,
+                154
+            ],
+            "zone_area": 74998
+        },
+        {
+            "id": 8,
+            "name": "kirin_beer",
+            "product_id": "4901411035703",
+            "quantity": 24,
+            "zone_roi": [
+                39,
+                687,
+                616,
+                112
+            ],
+            "zone_area": 68992
+        },
+        {
+            "id": 9,
+            "name": "lipton_original",
+            "product_id": "4710094021954",
+            "quantity": 8,
+            "zone_roi": [
+                655,
+                675,
+                231,
+                122
+            ],
+            "zone_area": 28182
+        },
+        {
+            "id": 10,
+            "name": "imei",
+            "product_id": "4710126005181",
+            "quantity": 3,
+            "zone_roi": [
+                19,
+                893,
+                168,
+                84
+            ],
+            "zone_area": 14112
+        },
+        {
+            "id": 11,
+            "name": "coffee",
+            "product_id": "4710179172113",
+            "quantity": 2,
+            "zone_roi": [
+                187,
+                888,
+                116,
+                91
+            ],
+            "zone_area": 10556
+        },
+        {
+            "id": 12,
+            "name": "noodle1",
+            "product_id": "4710088411983",
+            "quantity": 2,
+            "zone_roi": [
+                315,
+                883,
+                168,
+                92
+            ],
+            "zone_area": 15456
+        },
+        {
+            "id": 13,
+            "name": "noodle2",
+            "product_id": "4710088414243",
+            "quantity": 2,
+            "zone_roi": [
+                485,
+                879,
+                221,
+                96
+            ],
+            "zone_area": 21216
+        },
+        {
+            "id": 14,
+            "name": "noodle3",
+            "product_id": "8936048470814",
+            "quantity": 2,
+            "zone_roi": [
+                706,
+                835,
+                108,
+                144
+            ],
+            "zone_area": 15552
+        },
+        {
+            "id": 15,
+            "name": "noodle4",
+            "product_id": "4710088470313",
+            "quantity": 2,
+            "zone_roi": [
+                814,
+                859,
+                103,
+                123
+            ],
+            "zone_area": 12669
+        },
+        {
+            "id": 16,
+            "name": "custard",
+            "product_id": "8801062140398",
+            "quantity": 3,
+            "zone_roi": [
+                34,
+                1061,
+                161,
+                74
+            ],
+            "zone_area": 11914
+        },
+        {
+            "id": 17,
+            "name": "crunchoco",
+            "product_id": "4710126031548",
+            "quantity": 4,
+            "zone_roi": [
+                195,
+                1056,
+                72,
+                79
+            ],
+            "zone_area": 5688
+        },
+        {
+            "id": 18,
+            "name": "ovaltine",
+            "product_id": "4718262111285",
+            "quantity": 3,
+            "zone_roi": [
+                267,
+                1059,
+                74,
+                79
+            ],
+            "zone_area": 5846
+        },
+        {
+            "id": 19,
+            "name": "sweet_potato",
+            "product_id": "4710022030584",
+            "quantity": 2,
+            "zone_roi": [
+                341,
+                1061,
+                79,
+                79
+            ],
+            "zone_area": 6241
+        },
+        {
+            "id": 20,
+            "name": "potato",
+            "product_id": "4710022024972",
+            "quantity": 2,
+            "zone_roi": [
+                423,
+                1073,
+                79,
+                70
+            ],
+            "zone_area": 5530
+        },
+        {
+            "id": 21,
+            "name": "kido",
+            "product_id": "4712466025805",
+            "quantity": 1,
+            "zone_roi": [
+                504,
+                1066,
+                192,
+                74
+            ],
+            "zone_area": 14208
+        },
+        {
+            "id": 22,
+            "name": "big_potato",
+            "product_id": "4710022034605",
+            "quantity": 1,
+            "zone_roi": [
+                703,
+                1044,
+                176,
+                91
+            ],
+            "zone_area": 16016
+        },
+        {
+            "id": 23,
+            "name": "croc",
+            "product_id": "4710312010036",
+            "quantity": 2,
+            "zone_roi": [
+                77,
+                1193,
+                79,
+                122
+            ],
+            "zone_area": 9638
+        },
+        {
+            "id": 24,
+            "name": "dalli",
+            "product_id": "4012400528837",
+            "quantity": 2,
+            "zone_roi": [
+                156,
+                1248,
+                108,
+                67
+            ],
+            "zone_area": 7236
+        },
+        {
+            "id": 25,
+            "name": "raid",
+            "product_id": "4710314262426",
+            "quantity": 2,
+            "zone_roi": [
+                264,
+                1265,
+                94,
+                53
+            ],
+            "zone_area": 4982
+        },
+        {
+            "id": 26,
+            "name": "combat",
+            "product_id": "4897888000477",
+            "quantity": 3,
+            "zone_roi": [
+                360,
+                1251,
+                132,
+                67
+            ],
+            "zone_area": 8844
+        },
+        {
+            "id": 27,
+            "name": "toilet_paper",
+            "product_id": "4710114812999",
+            "quantity": 2,
+            "zone_roi": [
+                495,
+                1234,
+                139,
+                79
+            ],
+            "zone_area": 10981
+        },
+        {
+            "id": 28,
+            "name": "heinz_ketchup",
+            "product_id": "4718262424019",
+            "quantity": 1,
+            "zone_roi": [
+                639,
+                1167,
+                72,
+                146
+            ],
+            "zone_area": 10512
+        },
+        {
+            "id": 29,
+            "name": "miso_soup",
+            "product_id": "4902713134040",
+            "quantity": 3,
+            "zone_roi": [
+                715,
+                1171,
+                123,
+                132
+            ],
+            "zone_area": 16236
+        }
+    ]
+}
